@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-VeterinaryWebServicesApplication<VeterinaryWebServices>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "Team12.VeterinaryWebServices.VeterinaryWebServicesApplication",
+            "projectName": "VeterinaryWebServices",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
